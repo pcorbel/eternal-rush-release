@@ -19,7 +19,7 @@ Eternal Rush is a free fan ROM hack of *Yu-Gi-Oh! The Eternal Duelist Soul* (GBA
 
 ## Trailer
 
-[![Eternal Rush trailer](https://img.youtube.com/vi/PRpuF8qqsOE/maxresdefault.jpg)](https://www.youtube.com/watch?v=PRpuF8qqsOE)
+[![Eternal Rush trailer](https://img.youtube.com/vi/PRpuF8qqsOE/hqdefault.jpg)](https://www.youtube.com/watch?v=PRpuF8qqsOE)
 
 ## Screenshots
 
