@@ -6,7 +6,7 @@
 
 <p align="center"><a href="https://github.com/pcorbel/eternal-rush-release/releases/latest"><b>⬇ Download the latest release</b></a></p>
 
-<p align="center"><a href="https://www.youtube.com/watch?v=PRpuF8qqsOE">▶ Trailer</a> · <a href="https://www.romhacking.net/hacks/10721/">ROMhacking.net</a> · <a href="https://www.reddit.com/r/yugioh/comments/1yolndu/eternal_rush/">Reddit</a> · <a href="https://github.com/pcorbel/eternal-rush-release/issues">Report a bug</a></p>
+<p align="center"><a href="https://youtu.be/D6EQI3Trulg">▶ v1.1 video</a> · <a href="https://www.youtube.com/watch?v=PRpuF8qqsOE">Launch trailer</a> · <a href="https://www.romhacking.net/hacks/10721/">ROMhacking.net</a> · <a href="https://www.reddit.com/r/yugioh/comments/1yolndu/eternal_rush/">Reddit</a> · <a href="https://github.com/pcorbel/eternal-rush-release/issues">Report a bug</a></p>
 
 Eternal Rush is a free fan ROM hack of *Yu-Gi-Oh! The Eternal Duelist Soul* (GBA) that turns it into a Rush Duel game.
 
@@ -17,7 +17,13 @@ Eternal Rush is a free fan ROM hack of *Yu-Gi-Oh! The Eternal Duelist Soul* (GBA
 - **The original Campaign, rebuilt:** one duel a day, magazine days with gift cards, the yearly Championship and an ending
 - Open booster packs, build your Deck, learn the rules with the Tutorial lessons
 
-## Trailer
+## Videos
+
+**v1.1: card art on the field and in your hand**
+
+[![Eternal Rush v1.1](https://img.youtube.com/vi/D6EQI3Trulg/hqdefault.jpg)](https://youtu.be/D6EQI3Trulg)
+
+**Launch trailer**
 
 [![Eternal Rush trailer](https://img.youtube.com/vi/PRpuF8qqsOE/hqdefault.jpg)](https://www.youtube.com/watch?v=PRpuF8qqsOE)
 
