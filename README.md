@@ -44,7 +44,7 @@ Eternal Rush is a free fan ROM hack of *Yu-Gi-Oh! The Eternal Duelist Soul* (GBA
    | CRC32 | `DFD07A36` |
    | SHA-1 | `510fbba212aca9bab95ea12f8fd933e62ee34dea` |
 
-2. Download `eternal-rush-v1.0.zip` from the [latest release](https://github.com/pcorbel/eternal-rush-release/releases/latest).
+2. Download the zip (`eternal-rush-v1.0.1.zip`) from the [latest release](https://github.com/pcorbel/eternal-rush-release/releases/latest).
 3. Open [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) in your browser, pick your ROM, then `eternal-rush.bps`, and press **Apply patch**.
 4. Play the result on mGBA, a handheld or a flash cart, and start a **New Game**.
 
