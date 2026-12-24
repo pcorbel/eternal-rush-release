@@ -6,7 +6,7 @@
 
 <p align="center"><a href="https://github.com/pcorbel/eternal-rush-release/releases/latest"><b>⬇ Download the latest release</b></a></p>
 
-<p align="center"><a href="https://youtu.be/D6EQI3Trulg">▶ v1.1 video</a> · <a href="https://www.youtube.com/watch?v=PRpuF8qqsOE">Launch trailer</a> · <a href="https://www.romhacking.net/hacks/10721/">ROMhacking.net</a> · <a href="https://www.reddit.com/r/yugioh/comments/1yolndu/eternal_rush/">Reddit</a> · <a href="https://github.com/pcorbel/eternal-rush-release/issues">Report a bug</a></p>
+<p align="center"><a href="https://youtu.be/bWbsOI95NJ8">▶ v1.2 video</a> · <a href="https://www.youtube.com/watch?v=PRpuF8qqsOE">Launch trailer</a> · <a href="https://www.reddit.com/r/yugioh/comments/1yolndu/eternal_rush/">Reddit</a> · <a href="https://github.com/pcorbel/eternal-rush-release/issues">Report a bug</a></p>
 
 Eternal Rush is a free fan ROM hack of *Yu-Gi-Oh! The Eternal Duelist Soul* (GBA) that turns it into a Rush Duel game.
 
@@ -15,9 +15,15 @@ Eternal Rush is a free fan ROM hack of *Yu-Gi-Oh! The Eternal Duelist Soul* (GBA
 - **1,996 cards:** boosters KP01 to KP24, every Strongest Battle Deck, both Go Rush Decks, every Structure Deck and both Starter Decks
 - **20 rivals** from *SEVENS*, *Go Rush!!* and the classic series, each with their own Deck, Ace cut-ins and 5 levels that grow stronger every time you beat them
 - **The original Campaign, rebuilt:** one duel a day, magazine days with gift cards, the yearly Championship and an ending
-- Open booster packs, build your Deck, learn the rules with the Tutorial lessons
+- **Deck building made easy:** 20 Deck slots, card search by name, an Extra Deck list, and Get cards for one copy of each card of any set you have opened
+- **5 duel arenas**, card art on the field and in your hand, and Maximum Monsters as one wide picture
+- Open booster packs and learn the rules with the Tutorial lessons
 
 ## Videos
+
+**v1.2: Deck slots, card search, 5 arenas and big Maximums**
+
+[![Eternal Rush v1.2](https://img.youtube.com/vi/bWbsOI95NJ8/hqdefault.jpg)](https://youtu.be/bWbsOI95NJ8)
 
 **v1.1: card art on the field and in your hand**
 
@@ -50,7 +56,7 @@ Eternal Rush is a free fan ROM hack of *Yu-Gi-Oh! The Eternal Duelist Soul* (GBA
    | CRC32 | `DFD07A36` |
    | SHA-1 | `510fbba212aca9bab95ea12f8fd933e62ee34dea` |
 
-2. Download the zip (`eternal-rush-v1.1.zip`) from the [latest release](https://github.com/pcorbel/eternal-rush-release/releases/latest).
+2. Download the zip (`eternal-rush-v1.2.zip`) from the [latest release](https://github.com/pcorbel/eternal-rush-release/releases/latest).
 3. Open [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) in your browser, pick your ROM, then `eternal-rush.bps`, and press **Apply patch**.
 4. Play the result on mGBA, a handheld or a flash cart, and start a **New Game**.
 
