@@ -4,22 +4,29 @@
 
 <p align="center"><b>What if Rush Duel had come to the Game Boy Advance?</b></p>
 
-<p align="center"><a href="https://github.com/pcorbel/eternal-rush-release/releases/latest"><b>⬇ Download the latest release</b></a></p>
+<p align="center"><a href="https://pcorbel.github.io/eternal-rush-release/patch.html"><b>▶ Patch your ROM in your browser</b></a> · <a href="https://github.com/pcorbel/eternal-rush-release/releases/latest"><b>⬇ Download the latest release</b></a></p>
 
-<p align="center"><a href="https://youtu.be/bWbsOI95NJ8">▶ v1.2 video</a> · <a href="https://www.youtube.com/watch?v=PRpuF8qqsOE">Launch trailer</a> · <a href="https://www.reddit.com/r/yugioh/comments/1yolndu/eternal_rush/">Reddit</a> · <a href="https://github.com/pcorbel/eternal-rush-release/issues">Report a bug</a></p>
+<p align="center"><a href="https://pcorbel.github.io/eternal-rush-release/">Website</a> · <a href="https://youtu.be/NsnA_497qZw">v1.3 video</a> · <a href="https://www.youtube.com/watch?v=PRpuF8qqsOE">Launch trailer</a> · <a href="https://www.reddit.com/r/yugioh/comments/1yolndu/eternal_rush/">Reddit</a> · <a href="https://github.com/pcorbel/eternal-rush-release/issues">Report a bug</a></p>
 
 Eternal Rush is a free fan ROM hack of *Yu-Gi-Oh! The Eternal Duelist Soul* (GBA) that turns it into a Rush Duel game.
 
 - **Real Rush Duel rules:** draw until you hold 5, Summon as many monsters as you like, Maximum Summon, Fusion Summon, Legend cards
 - **A real Rush Duel rules engine**, built for the GBA
 - **1,996 cards:** boosters KP01 to KP24, every Strongest Battle Deck, both Go Rush Decks, every Structure Deck and both Starter Decks
-- **20 rivals** from *SEVENS*, *Go Rush!!* and the classic series, each with their own Deck, Ace cut-ins and 5 levels that grow stronger every time you beat them
+- **24 rivals and 36 Decks** from *SEVENS*, *Go Rush!!* and the classic series, with Ace cut-ins and 5 levels: a rival gains one every 5 wins, and ten of them bring new Decks
 - **The original Campaign, rebuilt:** one duel a day, magazine days with gift cards, the yearly Championship and an ending
 - **Deck building made easy:** 20 Deck slots, card search by name, an Extra Deck list, and Get cards for one copy of each card of any set you have opened
 - **5 duel arenas**, card art on the field and in your hand, and Maximum Monsters as one wide picture
+- **Play it your way:** Fast duels, 8000 or 4000 Life Points, 2020, 2023 or 2027 rules, choose your rival's Deck, duel against your own Decks
+- **Original music**, written for the game, or the first game's songs if you prefer
+- **A Shop:** your wins buy packs, boxes, Decks and card sleeves
 - Open booster packs and learn the rules with the Tutorial lessons
 
 ## Videos
+
+**v1.3: a new look, original music, six new rivals and a Shop**
+
+[![Eternal Rush v1.3](https://img.youtube.com/vi/NsnA_497qZw/hqdefault.jpg)](https://youtu.be/NsnA_497qZw)
 
 **v1.2: Deck slots, card search, 5 arenas and big Maximums**
 
@@ -37,14 +44,16 @@ Eternal Rush is a free fan ROM hack of *Yu-Gi-Oh! The Eternal Duelist Soul* (GBA
 
 | | |
 | :---: | :---: |
-| <img src="screenshots/02-maximum-summon.png" width="360" alt="Maximum Summon"> | <img src="screenshots/03-ace-cut-in.png" width="360" alt="A rival's Ace cut-in"> |
+| <img src="screenshots/02-maximum-summon.png" width="360" alt="Maximum Summon"> | <img src="screenshots/03-ace-cut-in.png" width="360" alt="Every rival's Ace makes an entrance"> |
 | Maximum Summon | Every rival's Ace makes an entrance |
-| <img src="screenshots/04-battle.png" width="360" alt="Battle scene"> | <img src="screenshots/05-fusion-summon.png" width="360" alt="Fusion Summon"> |
-| The battle scene | Fusion Summon |
-| <img src="screenshots/06-rival-select.png" width="360" alt="Rival select"> | <img src="screenshots/07-rival-dialogue.png" width="360" alt="Rival dialogue"> |
-| 20 rivals, 5 levels each | SEVENS, Go Rush!! and the legends |
-| <img src="screenshots/08-booster-packs.png" width="360" alt="Booster packs"> | <img src="screenshots/09-card-detail.png" width="360" alt="Card Detail"> |
-| 24 booster packs and 22 Decks | Full card pictures and text |
+| <img src="screenshots/04-battle.png" width="360" alt="The battle scene"> | <img src="screenshots/05-field.png" width="360" alt="Card art on the field"> |
+| The battle scene | Card art on the field |
+| <img src="screenshots/06-rival-select.png" width="360" alt="24 rivals, 5 levels each"> | <img src="screenshots/10-choose-a-deck.png" width="360" alt="Rivals with several Decks"> |
+| 24 rivals, 5 levels each | Rivals with several Decks |
+| <img src="screenshots/07-rival-dialogue.png" width="360" alt="SEVENS, Go Rush!! and the legends"> | <img src="screenshots/08-shop.png" width="360" alt="The Shop"> |
+| SEVENS, Go Rush!! and the legends | The Shop |
+| <img src="screenshots/09-card-detail.png" width="360" alt="Full card pictures and text"> | <img src="screenshots/12-customize.png" width="360" alt="Set the game up your way"> |
+| Full card pictures and text | Set the game up your way |
 
 ## How to play
 
@@ -56,8 +65,8 @@ Eternal Rush is a free fan ROM hack of *Yu-Gi-Oh! The Eternal Duelist Soul* (GBA
    | CRC32 | `DFD07A36` |
    | SHA-1 | `510fbba212aca9bab95ea12f8fd933e62ee34dea` |
 
-2. Download the zip (`eternal-rush-v1.2.zip`) from the [latest release](https://github.com/pcorbel/eternal-rush-release/releases/latest).
-3. Open [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) in your browser, pick your ROM, then `eternal-rush.bps`, and press **Apply patch**.
+2. Patch it right on the [website](https://pcorbel.github.io/eternal-rush-release/patch.html), or download the zip (`eternal-rush-v1.3.zip`) from the [latest release](https://github.com/pcorbel/eternal-rush-release/releases/latest).
+3. With the zip: open [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) in your browser, pick your ROM, then `eternal-rush.bps`, and press **Apply patch**.
 4. Play the result on mGBA, a handheld or a flash cart, and start a **New Game**.
 
 `HOW_TO_PATCH.md` in the zip walks you through it step by step, with fixes for common problems.
