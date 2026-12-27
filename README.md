@@ -57,6 +57,8 @@ Eternal Rush is a free fan ROM hack of *Yu-Gi-Oh! The Eternal Duelist Soul* (GBA
 
 ## How to play
 
+▶ [Watch how to install it, and how to keep your save](https://youtu.be/2sfh-_K1ddM)
+
 1. Get your own copy of *Yu-Gi-Oh! The Eternal Duelist Soul* (**USA**). It must match:
 
    | | |
@@ -70,6 +72,10 @@ Eternal Rush is a free fan ROM hack of *Yu-Gi-Oh! The Eternal Duelist Soul* (GBA
 4. Play the result on mGBA, a handheld or a flash cart, and start a **New Game**.
 
 `HOW_TO_PATCH.md` in the zip walks you through it step by step, with fixes for common problems.
+
+## What's next
+
+v1.4 is being planned: rivals who talk during duels, achievements, and an easier start for new players. [Follow it here](https://github.com/pcorbel/eternal-rush-release/milestone/4), and add a 👍 to the ideas you want most.
 
 ## Found a bug? Have an idea?
 
