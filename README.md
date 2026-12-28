@@ -8,7 +8,7 @@
 
 <p align="center"><a href="https://pcorbel.github.io/eternal-rush-release/">Website</a> · <a href="https://youtu.be/NsnA_497qZw">v1.3 video</a> · <a href="https://www.youtube.com/watch?v=PRpuF8qqsOE">Launch trailer</a> · <a href="https://www.reddit.com/r/yugioh/comments/1yolndu/eternal_rush/">Reddit</a> · <a href="https://github.com/pcorbel/eternal-rush-release/issues">Report a bug</a></p>
 
-Eternal Rush is a free fan ROM hack of *Yu-Gi-Oh! The Eternal Duelist Soul* (GBA) that turns it into a Rush Duel game.
+Eternal Rush is a free fan ROM hack that turns *Yu-Gi-Oh! The Eternal Duelist Soul* (GBA) into a Rush Duel game.
 
 - **Real Rush Duel rules:** draw until you hold 5, Summon as many monsters as you like, Maximum Summon, Fusion Summon, Legend cards
 - **A real Rush Duel rules engine**, built for the GBA
@@ -75,7 +75,7 @@ Eternal Rush is a free fan ROM hack of *Yu-Gi-Oh! The Eternal Duelist Soul* (GBA
 
 ## What's next
 
-v1.4 is being planned: rivals who talk during duels, achievements, and an easier start for new players. [Follow it here](https://github.com/pcorbel/eternal-rush-release/milestone/4), and add a 👍 to the ideas you want most.
+Players' ideas are in the [issues](https://github.com/pcorbel/eternal-rush-release/issues). Add a 👍 to the ones you want most.
 
 ## Found a bug? Have an idea?
 
