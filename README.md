@@ -1,4 +1,4 @@
-<p align="center"><img src="screenshots/01-title.png" width="480" alt="Eternal Rush title screen"></p>
+<p align="center"><img src="screenshots/header.png" alt="Eternal Rush, with Yuga and Kaiba"></p>
 
 <h1 align="center">Eternal Rush</h1>
 
@@ -6,23 +6,29 @@
 
 <p align="center"><a href="https://pcorbel.github.io/eternal-rush-release/patch.html"><b>▶ Patch your ROM in your browser</b></a> · <a href="https://github.com/pcorbel/eternal-rush-release/releases/latest"><b>⬇ Download the latest release</b></a></p>
 
-<p align="center"><a href="https://pcorbel.github.io/eternal-rush-release/">Website</a> · <a href="https://youtu.be/NsnA_497qZw">v1.3 video</a> · <a href="https://www.youtube.com/watch?v=PRpuF8qqsOE">Launch trailer</a> · <a href="https://www.reddit.com/r/yugioh/comments/1yolndu/eternal_rush/">Reddit</a> · <a href="https://github.com/pcorbel/eternal-rush-release/issues">Report a bug</a></p>
+<p align="center"><a href="https://pcorbel.github.io/eternal-rush-release/">Website</a> · <a href="https://youtu.be/Io5tEGp2rds">v2.0 video</a> · <a href="https://www.youtube.com/watch?v=PRpuF8qqsOE">Launch trailer</a> · <a href="https://www.reddit.com/r/yugioh/comments/1yolndu/eternal_rush/">Reddit</a> · <a href="https://github.com/pcorbel/eternal-rush-release/issues">Report a bug</a></p>
 
 Eternal Rush is a free fan ROM hack that turns *Yu-Gi-Oh! The Eternal Duelist Soul* (GBA) into a Rush Duel game.
 
-- **Real Rush Duel rules:** draw until you hold 5, Summon as many monsters as you like, Maximum Summon, Fusion Summon, Legend cards
+- **Real Rush Duel rules:** draw until you hold 5, Summon as many monsters as you like, Maximum Summon, Fusion Summon, Ritual Summon, Legend cards
 - **A real Rush Duel rules engine**, built for the GBA
-- **1,996 cards:** boosters KP01 to KP24, every Strongest Battle Deck, both Go Rush Decks, every Structure Deck and both Starter Decks
-- **24 rivals and 36 Decks** from *SEVENS*, *Go Rush!!* and the classic series, with Ace cut-ins and 5 levels: a rival gains one every 5 wins, and ten of them bring new Decks
-- **The original Campaign, rebuilt:** one duel a day, magazine days with gift cards, the yearly Championship and an ending
-- **Deck building made easy:** 20 Deck slots, card search by name, an Extra Deck list, and Get cards for one copy of each card of any set you have opened
+- **3,259 cards:** boosters KP01 to KP27, 23 other packs, 22 Decks and the promotional cards
+- **30 duelists and 60 Decks** from *SEVENS*, *Go Rush!!* and the older series. They gain a level every 5 wins, up to Lv 5, and talk during duels, each with their own words
+- **A Campaign with tournaments:** magazine days with gift cards, the Duel Ceremony, the Rush Duel Cup, the Championship and an ending
+- **A Shop:** your wins buy packs, whole Decks and card sleeves
+- **No repeats in packs until the set is complete:** a pack only brings cards you do not have yet, then the second copies, then the third ones
+- **The Password machine** of the original game, with [one code for each card](https://pcorbel.github.io/eternal-rush-release/packs.html#cards)
+- **30 puzzles** to win in one turn, a 17-lesson Tutorial and **60 achievements**
+- **Deck building made easy:** 20 Deck slots, card search by name, text and filters, an Extra Deck list, and each card's art in the lists
 - **5 duel arenas**, card art on the field and in your hand, and Maximum Monsters as one wide picture
-- **Play it your way:** Fast duels, 8000 or 4000 Life Points, 2020, 2023 or 2027 rules, choose your rival's Deck, duel against your own Decks
-- **Original music**, written for the game, or the first game's songs if you prefer
-- **A Shop:** your wins buy packs, boxes, Decks and card sleeves
-- Open booster packs and learn the rules with the Tutorial lessons
+- **Play it your way:** Fast duels, short animations, 8000 or 4000 Life Points, 2020, 2023 or 2027 rules, choose your opponent's Deck, duel against your own Decks
+- **13 original songs**, written for the game, or the first game's music if you prefer
 
 ## Videos
+
+**v2.0: every pack, six new duelists and a new Campaign**
+
+[![Eternal Rush v2.0](https://img.youtube.com/vi/Io5tEGp2rds/hqdefault.jpg)](https://youtu.be/Io5tEGp2rds)
 
 **v1.3: a new look, original music, six new rivals and a Shop**
 
@@ -44,20 +50,15 @@ Eternal Rush is a free fan ROM hack that turns *Yu-Gi-Oh! The Eternal Duelist So
 
 | | |
 | :---: | :---: |
-| <img src="screenshots/02-maximum-summon.png" width="360" alt="Maximum Summon"> | <img src="screenshots/03-ace-cut-in.png" width="360" alt="Every rival's Ace makes an entrance"> |
-| Maximum Summon | Every rival's Ace makes an entrance |
-| <img src="screenshots/04-battle.png" width="360" alt="The battle scene"> | <img src="screenshots/05-field.png" width="360" alt="Card art on the field"> |
-| The battle scene | Card art on the field |
-| <img src="screenshots/06-rival-select.png" width="360" alt="24 rivals, 5 levels each"> | <img src="screenshots/10-choose-a-deck.png" width="360" alt="Rivals with several Decks"> |
-| 24 rivals, 5 levels each | Rivals with several Decks |
-| <img src="screenshots/07-rival-dialogue.png" width="360" alt="SEVENS, Go Rush!! and the legends"> | <img src="screenshots/08-shop.png" width="360" alt="The Shop"> |
-| SEVENS, Go Rush!! and the legends | The Shop |
-| <img src="screenshots/09-card-detail.png" width="360" alt="Full card pictures and text"> | <img src="screenshots/12-customize.png" width="360" alt="Set the game up your way"> |
-| Full card pictures and text | Set the game up your way |
+| <img src="screenshots/02-maximum-summon.png" width="420" alt="Maximum Summon"> | <img src="screenshots/03-field.png" width="420" alt="The game tells you what an attack would do"> |
+| <img src="screenshots/04-campaign.png" width="420" alt="30 duelists, 5 levels each"> | <img src="screenshots/05-championship.png" width="420" alt="The Championship"> |
+| <img src="screenshots/06-shop.png" width="420" alt="The Shop"> | <img src="screenshots/07-fusion-summon.png" width="420" alt="Fusion Summon"> |
+| <img src="screenshots/08-opened-pack.png" width="420" alt="Packs, card by card"> | <img src="screenshots/09-duelist.png" width="420" alt="SEVENS, Go Rush!! and the legends"> |
+| <img src="screenshots/10-password.png" width="420" alt="The Password machine is back"> | <img src="screenshots/11-puzzles.png" width="420" alt="30 puzzles: win this turn"> |
 
 ## How to play
 
-▶ [Watch how to install it, and how to keep your save](https://youtu.be/2sfh-_K1ddM)
+▶ [Watch how to install it, and how to keep your save](https://youtu.be/RWJrx1RoyHA)
 
 1. Get your own copy of *Yu-Gi-Oh! The Eternal Duelist Soul* (**USA**). It must match:
 
@@ -67,9 +68,9 @@ Eternal Rush is a free fan ROM hack that turns *Yu-Gi-Oh! The Eternal Duelist So
    | CRC32 | `DFD07A36` |
    | SHA-1 | `510fbba212aca9bab95ea12f8fd933e62ee34dea` |
 
-2. Patch it right on the [website](https://pcorbel.github.io/eternal-rush-release/patch.html), or download the zip (`eternal-rush-v1.3.zip`) from the [latest release](https://github.com/pcorbel/eternal-rush-release/releases/latest).
+2. Patch it right on the [website](https://pcorbel.github.io/eternal-rush-release/patch.html), or download the zip (`eternal-rush-v2.0.zip`) from the [latest release](https://github.com/pcorbel/eternal-rush-release/releases/latest).
 3. With the zip: open [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) in your browser, pick your ROM, then `eternal-rush.bps`, and press **Apply patch**.
-4. Play the result on mGBA, a handheld or a flash cart, and start a **New Game**.
+4. Play the result on mGBA, a handheld or a flash cart, and start a **New Game**. Updating? Saves from v1.0 to v1.3 work in v2.0: pick **Continue**.
 
 `HOW_TO_PATCH.md` in the zip walks you through it step by step, with fixes for common problems.
 
