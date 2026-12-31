@@ -6,9 +6,10 @@ What is known today, so that you do not lose time on it. Something else? [Report
 
 **Saves**
 
+- There is no Save button: the game saves by itself, each time you change screens and at the end of a duel. A duel in progress is not saved.
 - A damaged save cannot be repaired. The game tells you when it finds one, and changes nothing until you choose. Keep a copy of your save file, above all before you update.
 - Saves go forward only. A save from v1.0 or later works in the newest version, but do not take it back to v1.3 or older.
-- Save states made with an older version are not safe to load. Save in the game before you update, then pick **Continue**.
+- Save states made with an older version are not safe to load. Before you update, go back to the main menu, where the game saves by itself; then pick **Continue** in the new version.
 - Saves from the original game do not work.
 
 **Not in the game**
