@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Known issues and tested devices
+    url: https://github.com/pcorbel/eternal-rush-release/blob/main/KNOWN_ISSUES.md
+    about: Look here first. Your question may have its answer.
+  - name: How to play, and how to keep your save
+    url: https://pcorbel.github.io/eternal-rush-release/patch.html
+    about: The Play page of the website.

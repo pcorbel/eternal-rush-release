@@ -24,6 +24,8 @@ Eternal Rush is a free fan ROM hack that turns *Yu-Gi-Oh! The Eternal Duelist So
 - **Play it your way:** Fast duels, short animations, 8000 or 4000 Life Points, 2020, 2023 or 2027 rules, choose your opponent's Deck, duel against your own Decks
 - **13 original songs**, written for the game, or the first game's music if you prefer
 
+**Newest version: [v2.0.1](https://github.com/pcorbel/eternal-rush-release/releases/latest)**, a small safety update of v2.0: the game tells you when a save is damaged. Everything new in v2.0 is in [its release notes](https://github.com/pcorbel/eternal-rush-release/releases/tag/v2.0.0).
+
 ## Videos
 
 **v2.0: every pack, six new duelists and a new Campaign**
@@ -68,19 +70,17 @@ Eternal Rush is a free fan ROM hack that turns *Yu-Gi-Oh! The Eternal Duelist So
    | CRC32 | `DFD07A36` |
    | SHA-1 | `510fbba212aca9bab95ea12f8fd933e62ee34dea` |
 
-2. Patch it right on the [website](https://pcorbel.github.io/eternal-rush-release/patch.html), or download the zip (`eternal-rush-v2.0.zip`) from the [latest release](https://github.com/pcorbel/eternal-rush-release/releases/latest).
+2. Patch it right on the [website](https://pcorbel.github.io/eternal-rush-release/patch.html), or download the zip (`eternal-rush-v2.0.1.zip`) from the [latest release](https://github.com/pcorbel/eternal-rush-release/releases/latest).
 3. With the zip: open [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) in your browser, pick your ROM, then `eternal-rush.bps`, and press **Apply patch**.
-4. Play the result on mGBA, a handheld or a flash cart, and start a **New Game**. Updating? Saves from v1.0 to v1.3 work in v2.0: pick **Continue**.
+4. Play the result on mGBA, the one it was tested on, or on [another device](KNOWN_ISSUES.md#tested-devices), and start a **New Game**. Updating? Saves from v1.0 to v2.0 work in v2.0.1: pick **Continue**.
 
 `HOW_TO_PATCH.md` in the zip walks you through it step by step, with fixes for common problems.
 
-## What's next
+## A bug, an idea, a device
 
-Players' ideas are in the [issues](https://github.com/pcorbel/eternal-rush-release/issues). Add a 👍 to the ones you want most.
-
-## Found a bug? Have an idea?
-
-[Open an issue](https://github.com/pcorbel/eternal-rush-release/issues) with what you did, the card or screen, and your emulator or device. A screenshot or a save state helps a lot.
+- **Something is wrong?** Look at the [known issues](KNOWN_ISSUES.md), then [report it](https://github.com/pcorbel/eternal-rush-release/issues/new?template=bug.yml). A screenshot or a save in a `.zip` helps a lot. Never attach the ROM.
+- **You have an idea?** [Send it](https://github.com/pcorbel/eternal-rush-release/issues/new?template=idea.yml), or add a 👍 to the [ones you want most](https://github.com/pcorbel/eternal-rush-release/issues).
+- **You play on a handheld, a phone or a flash cart?** [Tell other players how it runs](https://github.com/pcorbel/eternal-rush-release/issues/new?template=device.yml). The [list of tested devices](KNOWN_ISSUES.md#tested-devices) has only mGBA so far.
 
 ## Credits
 

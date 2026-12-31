@@ -1,0 +1,61 @@
+name: Something is wrong
+description: A bug, a card that does not do what it says, a duel that stops, a save problem
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for taking the time to write. Short answers are fine: only four of them are needed.
+        **Never attach the game's ROM**, original or patched. A file with a ROM will be removed.
+  - type: dropdown
+    id: version
+    attributes:
+      label: Version of Eternal Rush
+      description: The title screen shows it.
+      options:
+        - v2.0.1
+        - v2.0
+        - v1.3
+        - v1.2
+        - Older
+        - I do not know
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and emulator
+      placeholder: "Windows PC, mGBA 0.10.5. Or: a handheld and its core, a phone and its app, a flash cart"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you saw, and what you expected.
+    validations:
+      required: true
+  - type: input
+    id: code
+    attributes:
+      label: Code on the page "DUEL STOPPED" (only if you saw it)
+      description: The whole line, with the version. A picture of the page is fine too.
+      placeholder: "v2.0.1 E2-25470A63-D1.1-T1"
+  - type: textarea
+    id: how
+    attributes:
+      label: How can it be seen again?
+      description: The steps, as well as you remember them. For a duel, the opponent, their level, the cards involved and what was on the field.
+      placeholder: |
+        1. Duel against ...
+        2. Play ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: files
+    attributes:
+      label: Pictures and files (optional)
+      description: |
+        Drop a screenshot here. A save or a save state helps a lot: put the `.sav` or the state in a `.zip` first, as GitHub does not take these files as they are.
+        **No ROM, please.** Everybody can read what you attach.

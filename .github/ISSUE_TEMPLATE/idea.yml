@@ -1,0 +1,24 @@
+name: I have an idea
+description: Something you would like to see in the game or on the website
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Many features of the game began as a player's idea. Please look at the [open issues](https://github.com/pcorbel/eternal-rush-release/issues) first: if yours is there, add a 👍 to it.
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What would it make better?
+      description: When did you miss it?
+  - type: textarea
+    id: example
+    attributes:
+      label: An example (optional)
+      description: Another game that does it well, a picture, a drawing.
