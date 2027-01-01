@@ -26,6 +26,8 @@ Eternal Rush is a free fan ROM hack that turns *Yu-Gi-Oh! The Eternal Duelist So
 
 **Newest version: [v2.0.1](https://github.com/pcorbel/eternal-rush-release/releases/latest)**, a small safety update of v2.0: the game tells you when a save is damaged. Everything new in v2.0 is in [its release notes](https://github.com/pcorbel/eternal-rush-release/releases/tag/v2.0.0).
 
+Eternal Rush is a passion project made with AI assistance, directed and tested by a developer with more than 15 years of experience: [how it is made](https://pcorbel.github.io/eternal-rush-release/about.html#made).
+
 ## Videos
 
 **v2.0: every pack, six new duelists and a new Campaign**
