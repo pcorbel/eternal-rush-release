@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; connect-src 'self'; worker-src blob:; base-uri 'none'; form-action 'self'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Play Eternal Rush</title>
+<meta name="description" content="Pick your own ROM and your browser makes Eternal Rush, on a computer or a phone. Nothing is uploaded.">
+<meta property="og:site_name" content="Eternal Rush">
+<meta property="og:title" content="Play Eternal Rush">
+<meta property="og:description" content="Pick your own ROM and your browser makes Eternal Rush, on a computer or a phone. Nothing is uploaded.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://pcorbel.github.io/eternal-rush-release/patch.html">
+<meta property="og:image" content="https://pcorbel.github.io/eternal-rush-release/img/share-patch.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Play free: pick your ROM, your browser makes the game">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://pcorbel.github.io/eternal-rush-release/patch.html">
+<meta name="theme-color" content="#090a1a">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="icon" href="img/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="preload" href="fonts/black-ops-one.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/game.css">
+<script src="js/site-data.js" defer></script>
+<script src="js/app.js" defer></script>
+<script src="js/patcher.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html">Eternal <span>Rush</span></a>
+  <nav class="menu" id="menu" popover aria-label="Pages"><ul><li><a href="duelists.html">Duelists</a></li><li><a href="packs.html">Packs &amp; cards</a></li><li><a href="decks.html">Deck lists</a></li><li><a href="rules.html">Rules</a></li><li><a href="about.html">About</a></li></ul></nav>
+  
+  <button class="menu-button" type="button" popovertarget="menu"><i aria-hidden="true"></i><span class="sr">Menu</span></button>
+</div></header>
+<main id="main">
+<section class="play split" id="patcher"><div class="wrap">
+  <h1>Play Eternal Rush</h1>
+  <p class="lead">You bring your ROM. Your browser makes the game.</p>
+  <noscript><p class="panel">The patcher needs JavaScript. You can also <a href="#other">patch it another way</a>.</p></noscript>
+  <div class="maker">
+    <ol class="stepper"><li>Pick your ROM</li><li>Your browser makes the game</li><li>Save and play</li></ol>
+    <div class="desk">
+      <div id="drop" class="drop">
+        <input type="file" id="rom-file" class="sr" aria-describedby="rom-help">
+        <label for="rom-file"><span class="btn big">Pick your ROM</span><span class="hint">or drop it anywhere on this page</span></label>
+        <p id="rom-help"><i>Yu-Gi-Oh! The Eternal Duelist Soul</i>, <strong>USA</strong> version: a <code>.gba</code> file of 8 MB, or a <code>.zip</code> with it.</p>
+      </div>
+      <p id="patch-status" role="status"></p>
+      <progress id="patch-progress" max="100" value="0" aria-label="Progress" hidden></progress>
+      <div id="patch-error" class="result bad" role="alert" tabindex="-1" hidden>
+        <h2 id="error-title"></h2><p id="error-text"></p>
+        <p><button type="button" class="btn small" id="patch-retry" hidden>Try again</button></p>
+      </div>
+      <div id="patch-done" class="result good" tabindex="-1" aria-labelledby="done-title" hidden>
+        <h2 id="done-title">Your game is ready</h2>
+        <p>Eternal Rush v2.0.1, checked: it is exactly the released game.</p>
+        <div class="actions"><a class="btn big" id="save-game" href="#patcher">Save the game</a></div>
+        <p>Next: <a href="#next">open it on your device</a>. Updating? <a href="#update">Keep your save</a>.</p>
+        <p><button type="button" class="link" id="patch-again">Make it again</button></p>
+      </div>
+    </div>
+  <ul class="trust">
+    <li><b>Your ROM stays with you</b>It is read inside this page. Nothing is uploaded.</li>
+    <li><b>No other site, no tracker</b>This page is not allowed to contact anyone else.</li>
+    <li><b>One download</b>The patch, 28 MB. Your browser keeps it for next time.</li>
+  </ul>
+  </div>
+</div></section>
+<section class="band deep" id="next"><div class="wrap">
+  <div class="head"><h2>Where will you play?</h2><p>Open <code>eternal-rush.gba</code>, then pick <b>New Game</b>. It was tested on <a href="https://mgba.io/">mGBA</a> only. The others are known GBA emulators and devices: <a href="https://github.com/pcorbel/eternal-rush-release/blob/main/KNOWN_ISSUES.md#tested-devices">see what players tested, and add yours</a>.</p></div>
+  <ul class="cards">
+    <li class="panel"><h3>Computer</h3><p>mGBA, on Windows, Mac or Linux. Drop the game on its window.</p></li>
+    <li class="panel"><h3>Android</h3><p>RetroArch with its mGBA core. Load the game from your downloads.</p></li>
+    <li class="panel"><h3>iPhone and iPad</h3><p>Delta or RetroArch, from the App Store. Import the game from the Files app.</p></li>
+    <li class="panel"><h3>Handheld</h3><p>TrimUI, Anbernic, Miyoo and others: copy it to the GBA folder, usually <code>Roms/GBA</code>. Pick an mGBA core.</p></li>
+    <li class="panel"><h3>Game Boy Advance</h3><p>A flash cart that takes 32 MB games. Set the save type to SRAM if it asks.</p></li>
+    <li class="panel"><h3>Rather watch?</h3><p><a href="https://youtu.be/RWJrx1RoyHA">How to install it</a>, a video of 1 minute on YouTube.</p></li>
+  </ul>
+</div></section>
+<section class="band" id="update"><div class="wrap">
+  <div class="head"><h2>Update and keep your save</h2><p>Saves from v1.0 to v2.0 work in v2.0.1. Do not take a save you have played in it back to v1.3 or older.</p></div>
+  <ol class="steps">
+    <li>Go back to the main menu: the game saves by itself. Close it, then make a copy of your save file, often a <code>.sav</code> file next to the game.</li>
+    <li>Make the new game on this page from your <strong>original</strong> ROM, not from the old patched game.</li>
+    <li>Put the new <code>eternal-rush.gba</code> in place of the old game, in the same folder. Most emulators find the save by the game's name: the save must be <code>eternal-rush.sav</code>.</li>
+    <li>If your old game has another name, such as <code>eternal-rush-v1.3.gba</code>, rename its save to <code>eternal-rush.sav</code>. You only do this once.</li>
+    <li>Start the game and pick <b>Continue</b>. Do not load a save state made with an older version.</li>
+  </ol>
+  <p class="after"><a class="more" href="https://youtu.be/RWJrx1RoyHA?t=40">Watch these steps</a></p>
+</div></section>
+<section class="band deep" id="problems"><div class="wrap">
+  <div class="head"><h2>Something wrong?</h2></div>
+  <details><summary>The page says the ROM is not right</summary><p><b>Why:</b> It is another version, or it was already patched or changed.<br><b>What to do:</b> Use an untouched USA ROM that matches the values below.</p></details><details><summary>The game has no Continue, or your save is gone</summary><p><b>Why:</b> The save is from the original game, or the emulator does not find it.<br><b>What to do:</b> Check the save's file name and folder. With a save from the original game, start a New Game.</p></details><details><summary>Nothing is saved after a restart</summary><p><b>Why:</b> The emulator picked the wrong save type.<br><b>What to do:</b> Set the save type to SRAM (32 KB), or let mGBA detect it.</p></details><details><summary>Black screen on a handheld</summary><p><b>Why:</b> The game is about 30 MB instead of 8 MB.<br><b>What to do:</b> Update the firmware or the GBA core. mGBA cores run it.</p></details>
+  <p class="after">Something else? See the <a href="https://github.com/pcorbel/eternal-rush-release/blob/main/KNOWN_ISSUES.md">known issues</a>, or <a href="https://github.com/pcorbel/eternal-rush-release/issues/new?template=bug.yml">report a bug on GitHub</a>: the form asks what helps. Never attach the ROM.</p>
+</div></section>
+<section class="band" id="other"><div class="wrap">
+  <div class="head"><h2>Patch it another way</h2><p><a href="https://github.com/pcorbel/eternal-rush-release/releases/latest">The GitHub release</a> has a zip with the same patch, <code>eternal-rush.bps</code>. Apply it to your ROM with <a href="https://www.marcrobledo.com/RomPatcher.js/">Rom Patcher JS</a>, Floating IPS (Windows), MultiPatch (macOS) or any BPS patcher.</p></div>
+  <table class="stack sum">
+    <caption>The two files, to compare</caption>
+    <thead><tr><td></td><th scope="col">Your ROM, before</th><th scope="col">Eternal Rush v2.0.1, after</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Size</th><td data-label="Before"><span>8,388,608 bytes</span></td><td data-label="After"><span>32,067,700 bytes</span></td></tr>
+      <tr><th scope="row">CRC32</th><td data-label="Before"><code>DFD07A36</code></td><td data-label="After"><code>5F6CD6A2</code></td></tr>
+      <tr><th scope="row">SHA-1</th><td data-label="Before"><code>510fbba212aca9bab95ea12f8fd933e62ee34dea</code></td><td data-label="After"><code>12c2402608e8087bd4de1a8ae6af2b407d062b5d</code></td></tr>
+    </tbody>
+  </table>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <div>
+    <a class="brand" href="index.html">Eternal <span>Rush</span></a>
+    <p>A free Rush Duel ROM hack.</p>
+    <p>Thanks to everyone who plays and <a href="https://github.com/pcorbel/eternal-rush-release/issues">sends feedback</a>.</p>
+  </div>
+  <div>
+    <p>Yu-Gi-Oh! © Kazuki Takahashi / Konami. Yu-Gi-Oh! Rush Duel © Studio Dice/SHUEISHA, TV TOKYO, KONAMI. This is a free, unofficial fan project, not affiliated with or endorsed by Konami. The patch does not include the original game: bring your own ROM. Please support the official releases.</p>
+    <ul><li><a href="achievements.html">Achievements</a></li><li><a href="about.html#versions">Version history</a></li><li><a href="about.html#faq">Questions</a></li><li><a href="https://github.com/pcorbel/eternal-rush-release/issues/new?template=bug.yml">Report a bug</a></li><li><a href="https://github.com/pcorbel/eternal-rush-release">GitHub</a></li><li><a href="https://www.reddit.com/r/yugioh/comments/1yolndu/eternal_rush/">Reddit</a></li></ul>
+  </div>
+</div></footer>
+</body>
+</html>
